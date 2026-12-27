@@ -33,7 +33,7 @@ def get_gemini_report(label, confidence):
 
 Write a concise, professional 3-sentence forensic summary explaining what this result typically indicates (facial blending, lighting, or artifact consistency) and one recommended verification step."""
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt
         )
         return response.text
