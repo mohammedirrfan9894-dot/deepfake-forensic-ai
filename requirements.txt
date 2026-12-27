@@ -1,7 +1,6 @@
 flask
-tensorflow-cpu==2.18.0
+ai-edge-litert
 numpy
 pillow
-matplotlib
 google-genai
 gunicorn
